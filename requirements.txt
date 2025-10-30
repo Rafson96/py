@@ -1,0 +1,10 @@
+sentence-transformers
+transformers==4.30.2
+langdetect
+deep-translator
+gradio
+scikit-learn
+numpy
+pandas
+matplotlib
+nltk
